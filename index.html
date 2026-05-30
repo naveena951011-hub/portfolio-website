@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naveena Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Naveena Reddy</h1>
+            <p>CSE Student | Java Developer | Web Developer</p>
+            <p class="hero-subtitle">Building clean, modern web experiences with Java, JavaScript, and Full Stack development.</p>
+            <a class="hero-cta" href="#projects">View Projects</a>
+        </div>
+    </header>
+
+    <main class="page-wrapper">
+        <section class="card" id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a Computer Science Engineering student passionate about Java, Web Development, and Full Stack Development.
+                I enjoy creating responsive applications, learning new web technologies, and solving real-world problems.
+            </p>
+        </section>
+
+        <section class="card" id="skills">
+            <h2>Skills</h2>
+            <div class="skill-grid">
+                <span>Java</span>
+                <span>C Programming</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>DBMS</span>
+            </div>
+        </section>
+
+        <section class="card" id="projects">
+            <div class="section-header">
+                <div>
+                    <h2>Projects</h2>
+                    <p>Explore my work and add a new project directly to the database.</p>
+                </div>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <img src="images/project-1.svg" alt="Smart Attendance System" class="project-image">
+                    <h3>Smart Attendance System</h3>
+                    <p>Attendance management system using web technologies.</p>
+                    <small>Java, Web</small>
+                </article>
+                <article class="project-card">
+                    <img src="images/project-2.svg" alt="Highway Traffic Safety Project" class="project-image">
+                    <h3>Highway Traffic Safety Project</h3>
+                    <p>Community service project on accident prevention awareness.</p>
+                    <small>Research, Awareness</small>
+                </article>
+                <article class="project-card">
+                    <img src="images/project-3.svg" alt="Personal Portfolio Website" class="project-image">
+                    <h3>Personal Portfolio Website</h3>
+                    <p>Full-stack portfolio to showcase skills and projects.</p>
+                    <small>HTML, CSS, JavaScript</small>
+                </article>
+            </div>
+
+            <div class="section-header">
+                <div>
+                    <h2>Saved Projects</h2>
+                    <p>The portfolio backend will render saved projects here.</p>
+                </div>
+            </div>
+
+            <div class="project-list" id="project-list"></div>
+        </section>
+
+        <section class="card" id="add-project">
+            <h2>Add New Project</h2>
+            <p>Share details of a project you want to store in the portfolio backend.</p>
+            <div class="message" id="form-message"></div>
+            <form id="project-form">
+                <input type="text" id="title" placeholder="Project Title" required>
+                <textarea id="description" placeholder="Project Description" required></textarea>
+                <input type="text" id="technology" placeholder="Technology Used" required>
+                <input type="url" id="image" placeholder="Optional Image URL (https://...)">
+                <button type="submit">Submit Project</button>
+            </form>
+        </section>
+
+        <section class="card" id="contact">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:naveena@example.com">naveena@example.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/naveena-reddy-padigapati-26907b3b8" target="_blank" rel="noopener">linkedin.com/in/naveena-reddy-padigapati-26907b3b8</a></p>
+            <p>GitHub: <a href="https://github.com/naveena951011" target="_blank" rel="noopener">github.com/naveena951011</a></p>
+            <div class="social-links">
+                <a class="social-btn" href="https://www.linkedin.com/in/naveena-reddy-padigapati-26907b3b8" target="_blank" rel="noopener">LinkedIn Profile</a>
+                <a class="social-btn" href="https://github.com/naveena951011" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <button onclick="showMessage()">Say Hello</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Naveena Reddy</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
